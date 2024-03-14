@@ -33,15 +33,15 @@
 | Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | Número de características |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuántas características de calidad del software de las indicadas en la ISO9126 soporta la herramienta? |
+| Método de aplicación | Contar el número de características soportadas. |
+| Medición fórmula     | X = número de características soportadas. |
+| Interpretación       | 0 <= X. Mejor cuanto mayor. |
+| Tipo escala          | Ratio |
+| Tipo medida          | X = count |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
 | Nombre medida 5      | 						  |
