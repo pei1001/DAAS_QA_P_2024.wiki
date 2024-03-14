@@ -6,6 +6,6 @@
 | Nº de características	         |        | 	     |		        | 9        | 
 | Tipo de servicio	         |        | 	     |		on Cloud        | Local y on Cloud      | 
 | Badges	         |        | 	     |		Si        | Sí 	        |   
-| Exportación de reportes	         |        | 	     |		        |	Sí, en formato .pdf aunque es de pago        | 
+| Exportación de reportes	         |        | 	     |		Si, en diferentes formatos como JSON, texto o HTML        |	Sí, en formato .pdf aunque es de pago        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
