@@ -4,7 +4,7 @@
 | Nº de lenguajes soportados	         |        | 	     |		11        | 27        | 
 | Nº de métricas	         |        | 	     |		5        | 8        | 
 | Nº de características	         |        | 	     |		        | 9        | 
-| Tipo de servicio	         |        | 	     |		        | Local y on Cloud      | 
+| Tipo de servicio	         |        | 	     |		on Cloud        | Local y on Cloud      | 
 | Badges	         |        | 	     |		        | Sí 	        |   
 | Exportación de reportes	         |        | 	     |		        |	Sí, en formato .pdf aunque es de pago        | 
 
