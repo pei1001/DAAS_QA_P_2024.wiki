@@ -1,13 +1,13 @@
 
-| Nombre medida 1      | 						  |
+| Nombre medida 1      | Autenticación de usuarios |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿De cuántos métodos de autenticación dispone la herramienta? |
+| Método de aplicación | Contar el número de métodos de autenticación que provee la herramienta. |
+| Medición fórmula     | X = número de métodos de autenticación aceptados en la herramienta a evaluar. |
+| Interpretación       | 0 <= X. Mejor cuanto mayor. |
+| Tipo escala          | Ratio |
+| Tipo medida          | X = count |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
 
