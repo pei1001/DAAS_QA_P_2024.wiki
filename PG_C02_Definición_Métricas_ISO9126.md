@@ -56,15 +56,17 @@
 
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6       | Badges |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite generar badges para los repositorios? |
+| Método de aplicación | Comprobar si la herramienta soporta la creación de uno o más badges. |
+| Medición fórmula     | X = número de badges que la herramienta permite exportar. |
+| Interpretación       | 0 <= X. Mejor cuanto mayor. |
+| Tipo escala          | Ratio |
+| Tipo medida          | X = count |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
+
+
 
 | Nombre medida 7       | Exportación de reportes (pdf/html/csv/xml) |
 |----------------------|--------------------------|
