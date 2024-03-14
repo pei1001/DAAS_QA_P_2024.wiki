@@ -5,7 +5,7 @@
 | Nº de métricas	         |        | 	     |		5        | 8        | 
 | Nº de características	         |        | 	     |		        | 9        | 
 | Tipo de servicio	         |        | 	     |		on Cloud        | Local y on Cloud      | 
-| Badges	         |        | 	     |		        | Sí 	        |   
+| Badges	         |        | 	     |		Si        | Sí 	        |   
 | Exportación de reportes	         |        | 	     |		        |	Sí, en formato .pdf aunque es de pago        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
