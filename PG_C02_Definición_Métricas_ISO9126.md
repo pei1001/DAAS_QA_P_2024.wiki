@@ -22,15 +22,15 @@
 | Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | Número de métricas |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuántas métricas de calidad de código soporta la herramienta? |
+| Método de aplicación | Contar el número de métricas soportadas. |
+| Medición fórmula     | X = número de métricas soportadas. |
+| Interpretación       | 0 <= X. Mejor cuanto mayor. |
+| Tipo escala          | Ratio |
+| Tipo medida          | X = count |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
 | Nombre medida 4      | 						  |
