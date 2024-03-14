@@ -11,15 +11,15 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      | Número de lenguajes soportados |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuántos lenguajes de programación soporta la herramienta? |
+| Método de aplicación | Contar el número de lenguajes soportados.|
+| Medición fórmula     | X = número de lenguajes de programación soportados. |
+| Interpretación       | 0 <= X. Mejor cuanto mayor. |
+| Tipo escala          | Ratio |
+| Tipo medida          | X = count |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
 | Nombre medida 3      | 						  |
