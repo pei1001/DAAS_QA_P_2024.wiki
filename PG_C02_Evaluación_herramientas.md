@@ -1,8 +1,8 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Autenticación de usuarios	         |        | 	     |		        | Sí        | 
-| Nº de lenguajes soportados	         |        | 	     |		        | 27        | 
-| Nº de métricas	         |        | 	     |		        | 8        | 
+| Autenticación de usuarios	         |        | 	     |		2        | Sí        | 
+| Nº de lenguajes soportados	         |        | 	     |		11        | 27        | 
+| Nº de métricas	         |        | 	     |		5        | 8        | 
 | Nº de características	         |        | 	     |		        | 9        | 
 | Tipo de servicio	         |        | 	     |		        | Local y on Cloud      | 
 | Badges	         |        | 	     |		        | Sí 	        |   
