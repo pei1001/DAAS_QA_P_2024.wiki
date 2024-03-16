@@ -3,7 +3,7 @@
 | Autenticación de usuarios	         |   3    | 	     |		2        | Sí        | 
 | Nº de lenguajes soportados	         |    49    | 	     |		11        | 27        | 
 | Nº de métricas	         |    5    | 	     |		5        | 8        | 
-| Nº de características	         |        | 	     |		 5       | 9        | 
+| Nº de características	         |    5    | 	     |		 5       | 9        | 
 | Tipo de servicio	         |   on Cloud     | 	     |		on Cloud        | Local y on Cloud      | 
 | Badges	         |   Sí (2)     | 	     |		Si        | Sí 	        |   
 | Exportación de reportes	         |   No     | 	     |		Si, en diferentes formatos como JSON, texto o HTML        |	Sí, en formato .pdf aunque es de pago        | 
