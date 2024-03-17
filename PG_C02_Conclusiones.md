@@ -39,4 +39,4 @@ Por general todas las aplicaciones tratadas son interesantes y nos ayudarán en 
 
 Para empezar SonarQube es la aplicación más completa de todas y la que más opciones nos proporciona, pero el hecho de que sea de pago puede hacerla inaccesible para algunos usuarios, pero aún así su uso en la versión gratuita es muy sencillo y puede ayudar al desarrollador a mejorar su código ahorrando tiempo.
 
-En cuanto a Codebeat es muy sencilla de utilizar y da una nota de  de como avanza tu código. Al igual que SonarQube es de pago si quieres subir repositorios privados pero si trabajas con repositorios públicos es una buena opción a considerar. 
+En cuanto a Codebeat es muy sencilla de utilizar y da una nota a cada clase y se puede ver como va mejorando tu código. Al igual que SonarQube es de pago si quieres subir repositorios privados pero si trabajas con repositorios públicos es una buena opción a considerar. 
