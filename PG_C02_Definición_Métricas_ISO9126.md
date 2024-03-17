@@ -77,3 +77,18 @@
 | Tipo escala          | 2 Valores: Verdadero y Falso. |
 | Tipo medida          | Nominal |
 | Fuente de medición   | Documentación oficial de cada herramienta. |
+
+
+
+
+Esta medida no va a ser usada en el análisis de las aplicaciones, pero la añado para que todos los miembros del grupo hayamos hecho 2 medidas distintas.
+
+| Nombre medida 8      | Soporte de integración de control de versiones |
+|----------------------|--------------------------|
+| Propósito            | ¿La herramienta es compatible con sistemas de control de versiones? |
+| Método de aplicación | Comprobar si la herramienta ofrece integración con al menos un sistema de control de versiones como Git, SVN, Mercurial,etc. |
+| Medición fórmula     | X = Verdadero o Falso. |
+| Interpretación       | X = Verdadero, si permite al menos un sistema de control de versiones. - X = Falso, si no la permite. |
+| Tipo escala          | 2 Valores: Verdadero y Falso. |
+| Tipo medida          | Nominal |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
