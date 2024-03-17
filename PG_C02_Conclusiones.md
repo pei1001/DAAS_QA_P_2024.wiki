@@ -28,3 +28,7 @@ En resumen, Codacy es una herramienta esencial para la evaluación y mejora de l
 
 
 ## Conclusión de general 
+
+Por general todas las aplicaciones tratadas son interesantes y nos ayudarán en nuestras tareas de control de calidad, pero dependiendo del contexto podremos necesitar usar unas u otras.
+
+Para empezar SonarQube es la aplicación más completa de todas y la que más opciones nos proporciona, pero el hecho de que sea de pago puede hacerla inaccesible para algunos usuarios, pero aún así su uso en la versión gratuita es muy sencillo y puede ayudar al desarrollador a mejorar su código ahorrando tiempo.
