@@ -10,7 +10,13 @@ Para concluir hay que destacar que, a pesar de que enlazar SonarCloud con un rep
 Cabe destacar que las medidas usadas para carecterizar para estas aplicaciones hacen que SonarCloud parezca la mejor herramientas y más versátil, pero no se ha tenido en cuenta en ningún momento que muchas de las características que nos provee son en sus versiones premium (de pago) que además solo estarán disponibles en su versión local. Tampoco se han carecterizado ni la velocidad de ejecución de cada aplicación ni si los análisis que hacen son correctos o no, o si son incompletos.
 
 ## Conclusiones Codebeat
+Codebeat es una plataforma de análisis de código estático que ayuda a los desarrolladores a mejorar la calidad de su código. Ofrece análisis automatizados para identificar problemas comunes en el código, como errores, vulnerabilidades y duplicaciones. 
 
+Puede calcular la complejidad ciclomática y la profundidad de anidamiento del código, lo que te ayudará a identificar las áreas que son más difíciles de entender y mantener. Además, genera informes detallados que te ayudarán a comprender los problemas de tu código y a tomar medidas para corregirlos.
+
+El único inconveniente que le veo es la opción de pago para poder subir repositorios privados, y puede no ser accesible para todos los equipos.
+
+En general, Codebeat es una herramienta valiosa que puede ayudarte a mejorar la calidad de tu código y si buscas una herramienta que te ayude a identificar y corregir los problemas de tu código, es una buena opción a considerar.
 
 
 ## Conclusiones Codacy
@@ -32,3 +38,5 @@ En resumen, Codacy es una herramienta esencial para la evaluación y mejora de l
 Por general todas las aplicaciones tratadas son interesantes y nos ayudarán en nuestras tareas de control de calidad, pero dependiendo del contexto podremos necesitar usar unas u otras.
 
 Para empezar SonarQube es la aplicación más completa de todas y la que más opciones nos proporciona, pero el hecho de que sea de pago puede hacerla inaccesible para algunos usuarios, pero aún así su uso en la versión gratuita es muy sencillo y puede ayudar al desarrollador a mejorar su código ahorrando tiempo.
+
+En cuanto a Codebeat es muy sencilla de utilizar y da una nota de  de como avanza tu código. Al igual que SonarQube es de pago si quieres subir repositorios privados pero si trabajas con repositorios públicos es una buena opción a considerar. 
