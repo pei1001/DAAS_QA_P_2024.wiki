@@ -47,11 +47,11 @@
 | Nombre medida 5       | Tipo de servicio |
 |----------------------|--------------------------|
 | Propósito            | ¿Qué modelo de servicio ofrece la herramienta? |
-| Método de aplicación | Comprobar si la herramienta soporta servicio local (escritorio), _cloud _o ambos. |
-| Medición fórmula     | Aplicación de escritorio/_cloud_ |
-| Interpretación       | Mejor si soporta ambos tipos de servicio. |
+| Método de aplicación | Comprobar si la herramienta ofrece servicios en local (aplicación de escritorio) o on Cloud (en la nube) o ambas. |
+| Medición fórmula     | Local/on Cloud |
+| Interpretación       | Si ofrece ambos servicios mejor. |
 | Tipo escala          | Nominal |
-| Tipo medida          | Tres posibles valores: Escritorio, _cloud_, ambos |
+| Tipo medida          | Tres posibles valores: Local, on cloud, ambos |
 | Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
