@@ -1,8 +1,10 @@
 ## Conclusiones SonarQube
 SonarQube junto a su versión en la nube SonarCloud son unas grandes herramientas de análisis de código y de la calidad de este. 
-Ambas son capaces de adaptarse a una gran diversidad de proyecto gracias a sus múltiples posibilidades de configuración, permitiendo aplicar varias reglas junto con rangos y valores límites. Además, gracias a que da soporte a bastantes lenguajes de programación (27) y que permite utilizar los repositorios online más conocidos, como son Github, GitLab o BitBucket, tenemos una cobertura muy completa.
+Ambas son capaces de adaptarse a una gran diversidad de proyecto gracias a sus múltiples posibilidades de configuración, permitiendo aplicar varias reglas junto con rangos y valores límites. Además, gracias a que da soporte a bastantes lenguajes de programación (27) y que permite utilizar 8 métodos distintos de autenticación (HTTP header, LDAP, SAML with: Azure, ADKeycloak,Okta, GitHub, Bitbucket Cloud, GitLab) tenemos una cobertura muy completa.
 
 El hecho de ofrecer tanto una aplicación en la nube como una en la nube da una gran versatilidad a SonarQube. Su versión on-cloud ofrece la conveniencia de realizar análisis de código en la nube, lo que simplifica la configuración y el mantenimiento, y es especialmente útil para proyectos alojados en repositorios online. Por otra parte, su versión en escritorio brinda un mayor control sobre la infraestructura y los datos del análisis, lo que puede ser preferible en entornos donde la seguridad o la privacidad son preocupaciones principales. Esta flexibilidad permite a los equipos aprovechar lo mejor de ambos mundos, adaptando SonarQube a sus necesidades específicas de desarrollo y calidad de código.
+
+
 
 Para concluir hay que destacar que, a pesar de que enlazar SonarCloud con un repositorio no se hace de una manea muy intuitiva ni sencilla para el usuario medio, una vez hecho su interfaz si que será gratamente intuitiva, contando con diversos gráficos, un visor de código y hasta 11 distintivos para ver fácilmente los resultados obtenidos del análisis, ofreciendo además una posible solución a los errores encontrados según las reglas que hayamos configurado, permitiendo al desarrollador ahorrarse tiempo al simplificar sus tareas de de control de calidad.
 
