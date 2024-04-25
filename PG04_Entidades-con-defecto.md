@@ -50,7 +50,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| Internal Duplication | Método | calculateKnightLegals   | [1077-1166 ](https://github.com/amir650/BlackWidow-Chess/blob/a1e93ed92f2587fcd9acc6cd7adb2e8e603fa9f0/src/com/chess/engine/bitboards/BitBoard.java#L1069)| - | inCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
