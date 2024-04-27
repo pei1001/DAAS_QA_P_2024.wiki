@@ -52,7 +52,7 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Internal Duplication | Método | calculateKnightLegals   | [1077-1166 ](https://github.com/amir650/BlackWidow-Chess/blob/a1e93ed92f2587fcd9acc6cd7adb2e8e603fa9f0/src/com/chess/engine/bitboards/BitBoard.java#L1069)| - | inCode |
 | Internal Duplication   |  Método     |opcP1vsP2 |[[262-309]](https://github.com/RaulitoRS97/tres_en_raya_consola/blob/master/src/tres_en_raya_consola/UsoTresEnRaya.java)          | - | inCode |
-|            |           |             |          |                         |                    |
+| Internal Duplication   |  Método     |opcIA1vsIA2|[[112-158]](https://github.com/RaulitoRS97/tres_en_raya_consola/blob/master/src/tres_en_raya_consola/UsoTresEnRaya.java)          | - | inCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
